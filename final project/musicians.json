@@ -1,0 +1,113 @@
+{
+    "John": [
+        ["Monday", 10, 13],
+        ["Wednesday", 14, 17],
+        ["Friday", 12, 16]
+    ],
+    "Alex": [
+        ["Tuesday", 9, 12],
+        ["Thursday", 14, 18],
+        ["Saturday", 10, 14]
+    ],
+    "Emma": [
+        ["Monday", 12, 16],
+        ["Wednesday", 9, 12],
+        ["Friday", 15, 19]
+    ],
+    "Daniel": [
+        ["Monday", 9, 12],
+        ["Tuesday", 14, 17],
+        ["Thursday", 10, 13],
+        ["Sunday", 12, 16]
+    ],
+    "Michael": [
+        ["Tuesday", 11, 15],
+        ["Wednesday", 13, 16],
+        ["Friday", 9, 13]
+    ],
+    "Sarah": [
+        ["Monday", 14, 18],
+        ["Thursday", 9, 12],
+        ["Saturday", 15, 19]
+    ],
+    "James": [
+        ["Monday", 10, 14],
+        ["Wednesday", 16, 20],
+        ["Friday", 13, 17],
+        ["Sunday", 10, 13]
+    ],
+    "David": [
+        ["Tuesday", 10, 13],
+        ["Thursday", 12, 16],
+        ["Saturday", 9, 12]
+    ],
+    "Olivia": [
+        ["Monday", 9, 15],
+        ["Wednesday", 11, 14],
+        ["Friday", 14, 18]
+    ],
+    "Ryan": [
+        ["Tuesday", 13, 18],
+        ["Wednesday", 9, 12],
+        ["Thursday", 16, 20],
+        ["Sunday", 14, 18]
+    ],
+    "Kevin": [
+        ["Monday", 15, 19],
+        ["Wednesday", 12, 15],
+        ["Saturday", 11, 16]
+    ],
+    "Sophia": [
+        ["Tuesday", 9, 14],
+        ["Thursday", 13, 17],
+        ["Friday", 16, 20]
+    ],
+    "Ethan": [
+        ["Monday", 11, 15],
+        ["Wednesday", 14, 18],
+        ["Friday", 10, 14],
+        ["Sunday", 9, 12]
+    ],
+    "Lucas": [
+        ["Tuesday", 15, 19],
+        ["Thursday", 10, 14],
+        ["Saturday", 13, 17]
+    ],
+    "Grace": [
+        ["Monday", 13, 17],
+        ["Wednesday", 10, 13],
+        ["Friday", 12, 15],
+        ["Sunday", 16, 20]
+    ],
+    "Nathan": [
+        ["Tuesday", 12, 16],
+        ["Thursday", 15, 19],
+        ["Saturday", 10, 13]
+    ],
+    "Benjamin": [
+        ["Monday", 9, 13],
+        ["Wednesday", 15, 19],
+        ["Friday", 11, 16],
+        ["Saturday", 14, 18]
+    ],
+    "Chloe": [
+        ["Tuesday", 10, 14],
+        ["Wednesday", 12, 17],
+        ["Thursday", 9, 13],
+        ["Sunday", 11, 15]
+    ],
+    "Andrew": [
+        ["Monday", 16, 20],
+        ["Tuesday", 9, 12],
+        ["Thursday", 14, 18],
+        ["Friday", 13, 17],
+        ["Saturday", 12, 16]
+    ],
+    "William": [
+        ["Monday", 12, 15],
+        ["Wednesday", 10, 14],
+        ["Thursday", 11, 15],
+        ["Friday", 15, 19],
+        ["Sunday", 13, 17]
+    ]
+}
